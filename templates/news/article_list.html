@@ -1,0 +1,8 @@
+<h1>Список статей</h1>
+<ul>
+{% for article in articles %}
+    <li>{{ article.title }} — {{ article.date_created }}</li>
+{% empty %}
+    <li>Статей пока нет.</li>
+{% endfor %}
+</ul>
